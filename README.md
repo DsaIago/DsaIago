@@ -1,6 +1,6 @@
 ## Hello! I'm Faayz Gabriel 🖐️
 
-[![Alvor.Trade](https://img.shields.io/badge/Alvor.Trade-Crypto%20Platform-000000?style=for-the-badge&logo=bitcoin&logoColor=F7931A)](https://alvor.trade)
+[![FlowSplit]([https://img.shields.io/badge/Alvor.Trade-Crypto%20Platform-000000?style=for-the-badge&logo=bitcoin&logoColor=F7931A](https://ci3.googleusercontent.com/meips/ADKq_Nbb-pmMRT5sEseVTrF2v-BAxYxrAk43NwvsrVI3hvv0v7Pora9am5dDTOHskKGMEoosf8l6A0f9O46TyQWJoxoGLnu4Z6ALr4AZiipNgtNRpWPXiKAfOCViHttjxxJv=s0-d-e1-ft#https://s3.us-east-2.amazonaws.com/flowsplit-prd-public.s3/LOGOS/logo.png))](https://alvor.trade)
 
 ## FLOWSPLIT I use daily
 
